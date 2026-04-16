@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "605068782170",
+    "project_id": "testprojects-be271",
+    "storage_bucket": "testprojects-be271.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605068782170:android:71f7bd3210582be5ecc663",
+        "android_client_info": {
+          "package_name": "com.sujith.appdeeplinks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTR9gsZM0veJnRd7TjDK3hEa7zPxKNLcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
